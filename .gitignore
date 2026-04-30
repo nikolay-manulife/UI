@@ -1,0 +1,21 @@
+# Node / frontend
+node_modules/
+dist/
+.cache/
+*.local
+
+# Python backend
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store

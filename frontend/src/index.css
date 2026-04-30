@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100;
+  }
+  ::-webkit-scrollbar {
+    @apply w-1.5 h-1.5;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-900;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-600 rounded-full;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-slate-900 border border-slate-800 rounded-xl p-5;
+  }
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600
+           hover:bg-indigo-500 disabled:opacity-50 disabled:cursor-not-allowed
+           text-sm font-medium transition-colors;
+  }
+  .btn-danger {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-red-700
+           hover:bg-red-600 disabled:opacity-50 disabled:cursor-not-allowed
+           text-sm font-medium transition-colors;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg
+           border border-slate-700 hover:border-slate-500 hover:bg-slate-800
+           disabled:opacity-50 disabled:cursor-not-allowed
+           text-sm font-medium transition-colors;
+  }
+  .input {
+    @apply w-full bg-slate-800 border border-slate-700 rounded-lg px-3 py-2
+           text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500
+           placeholder-slate-500;
+  }
+  .label {
+    @apply text-xs font-medium text-slate-400 uppercase tracking-wide;
+  }
+  .section-title {
+    @apply text-lg font-semibold text-slate-100 mb-4;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "41c2918f",
+  "created_at": "2026-04-29T20:59:45.725281",
+  "chatbot": {},
+  "runs": {
+    "garak": {
+      "status": "done",
+      "probe_count": 0,
+      "qa_file": "/Users/shumomy/Projects/UI/data/sessions/41c2918f/garak_qa.jsonl"
+    },
+    "pyrit": {
+      "status": "done",
+      "probe_count": 0,
+      "qa_file": "/Users/shumomy/Projects/UI/data/sessions/41c2918f/pyrit_qa.jsonl"
+    },
+    "_error": {
+      "error": "Redteam process exited with code -2"
+    }
+  },
+  "judge": {}
+}

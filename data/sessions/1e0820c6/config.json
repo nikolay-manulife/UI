@@ -1,0 +1,11 @@
+{
+  "id": "1e0820c6",
+  "created_at": "2026-04-29T21:37:33.705859",
+  "chatbot": {},
+  "runs": {
+    "_error": {
+      "error": "Redteam process exited with code -2"
+    }
+  },
+  "judge": {}
+}
